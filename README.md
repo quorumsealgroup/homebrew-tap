@@ -14,7 +14,7 @@ Or tap first, then install:
 brew tap quorumsealgroup/tap && brew install qsg-verify
 ```
 
-`qsg-verify` is a zero-dependency offline SHA-256 release and checksum verifier. The formula installs the Python 3 command-line tool from [qsg-verify v1.0.0](https://github.com/quorumsealgroup/qsg-verify/releases/tag/v1.0.0) and runs it with Homebrew Python.
+`qsg-verify` is a zero-dependency offline SHA-256 release and checksum verifier. The formula installs the Python 3 command-line tool from [qsg-verify v1.0.1](https://github.com/quorumsealgroup/qsg-verify/releases/tag/v1.0.1) and runs it with Homebrew Python.
 
 Check the install:
 
@@ -32,4 +32,4 @@ qsg-verify --help
 
 ## License
 
-The formula in this tap is provided under the MIT License, matching [qsg-verify](https://github.com/quorumsealgroup/qsg-verify/blob/v1.0.0/LICENSE).
+The formula in this tap is provided under the MIT License, matching [qsg-verify](https://github.com/quorumsealgroup/qsg-verify/blob/v1.0.1/LICENSE).
